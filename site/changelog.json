@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-22T22:37:33.075Z",
-  "entries_sha256": "f4ea8e137c1882cb88ecb055ea5bfea14d3e7b4dcf36f38c5aa3fd63f5d972a8",
+  "generated_at": "2026-12-22T22:57:50.311Z",
+  "entries_sha256": "1e80a0d12ce7c1f511dca0258fc1eb19d49dbff28f231d9bd93eaf320fcd3fdb",
   "entries": [
+    {
+      "sha": "ef23a86d9e857b5f7973733e382940901608fad3",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.2.2: the first release with a source archive",
+      "body_lines": [
+        "No change to the app itself; this release exists so that the source archive is published alongside the executables."
+      ]
+    },
+    {
+      "sha": "f1f022049deb81a9d9e3adc8f45890da9cfae8db",
+      "date": "2026-12-22",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "myaibench can be built from source: every release ships a source archive",
+      "body_lines": [
+        "Each release now includes myaibench-v<version>-source.tar.gz with the app's source, the benchmark suite it embeds and a README of build steps (Rust 1.88+, cargo build --release --locked). The download page offers it under \"Build it from source\" with its SHA-256, and /api/v1/releases/latest lists it as `source`. Older releases have no archive."
+      ]
+    },
     {
       "sha": "b2aae4326ac3be8d5a1a609db971d7d34c352509",
       "date": "2026-12-22",
