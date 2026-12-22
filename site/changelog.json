@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-22T21:39:30.691Z",
-  "entries_sha256": "06f059a264bc87ef0c555152e6e7febcb1df28722b81b4dc5c202f8e273c74ec",
+  "generated_at": "2026-12-22T21:49:32.780Z",
+  "entries_sha256": "8e5c410a0579640c65c2d261502ebfc52988a2dfc841ada3c36b95f134144708",
   "entries": [
+    {
+      "sha": "f8916d84cbbb32dc3abb1686113dc49d50c79862",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.2.1: pick your model from a folder",
+      "body_lines": [
+        "This release adds the folder browser on the Model screen (press f, s to remember the folder) and the `myaibench models` command. Run `myaibench update` to get it."
+      ]
+    },
     {
       "sha": "366e208b5bead11a7093d21fc44891883210160f",
       "date": "2026-12-22",
