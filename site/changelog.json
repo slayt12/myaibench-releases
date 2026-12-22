@@ -1,24 +1,20 @@
 {
-  "generated_at": "2026-12-22T22:17:41.283Z",
-  "entries_sha256": "b380a07f54863140eef33a82a4de0a97b6f9fb286810ebb24356a3211a91c127",
+  "generated_at": "2026-12-22T22:37:33.075Z",
+  "entries_sha256": "f4ea8e137c1882cb88ecb055ea5bfea14d3e7b4dcf36f38c5aa3fd63f5d972a8",
   "entries": [
     {
-      "sha": "cde28f4e7729698a41bc13e7fa0ffcccc7f302d9",
+      "sha": "b2aae4326ac3be8d5a1a609db971d7d34c352509",
       "date": "2026-12-22",
       "areas": [
-        "tui"
+        "web"
       ],
-      "subject": "tui: folder-browser render test uses the platform path separator",
-      "body_lines": []
-    },
-    {
-      "sha": "074800fdd4674df4dafb8dd203686c191370f113",
-      "date": "2026-12-22",
-      "areas": [
-        "tui"
-      ],
-      "subject": "tui: folder-browser mouse test uses the platform path separator",
-      "body_lines": []
+      "subject": "Website: engine versions in every table, one context label, and what \"best\" means",
+      "body_lines": [
+        "- Run tables, ranking cards, best-per-model and your account page now show the engine version next to the engine name (long versions are shortened, hover for all).",
+        "- The run mode (managed, attached, remote) in tables and run badges links to a new glossary at /docs#modes that says what each one means for the recorded settings.",
+        "- Setting chips name the context window the same way for every engine (context=32k) instead of each engine's own flag, and Ollama's two context keys collapse into the one that applies.",
+        "- Every \"Best configuration\" heading states how best is decided (generation 40 %, quality 25 %, memory efficiency 20 %, prompt 15 %, median of a configuration's runs) with a link to the full rule; the Score column explains itself on hover and best-per-model shows the score; summary cards say when a figure is a median of several runs and that the link opens the fastest of them."
+      ]
     },
     {
       "sha": "5a19f7eadb2bf9a5e002077c5eb182323875e702",
@@ -35,8 +31,7 @@
       "sha": "0b8fd2e7df8d096d47634f6bafccc567f08fd201",
       "date": "2026-12-22",
       "areas": [
-        "web",
-        "tui"
+        "web"
       ],
       "subject": "Website: the AdSense tag is now in every public page's HTML head",
       "body_lines": [
@@ -122,7 +117,6 @@
       "sha": "e9dd386ce30b2e1130417b9102c7aa5a2260bb80",
       "date": "2026-12-22",
       "areas": [
-        "web",
         "tui",
         "spec"
       ],
@@ -218,7 +212,6 @@
       "sha": "5f59798bbfcf7461704c02accacdc9df24057a06",
       "date": "2026-12-21",
       "areas": [
-        "web",
         "tui",
         "spec"
       ],
@@ -244,7 +237,6 @@
       "sha": "02a1e1665138ea7976ec64f5ac00d97c990a5aac",
       "date": "2026-12-21",
       "areas": [
-        "web",
         "spec"
       ],
       "subject": "Publish the suite prompts at /suite and as raw downloads",
@@ -310,7 +302,6 @@
       "sha": "da7778f13377d9d06e3cbb0c427054c86d3fb8e4",
       "date": "2026-12-21",
       "areas": [
-        "web",
         "spec"
       ],
       "subject": "Admin dashboard, site settings and Strata support on the web",
@@ -350,7 +341,6 @@
       "sha": "1d7574148ecef4032c92eb0db888bc0425e3341b",
       "date": "2026-12-21",
       "areas": [
-        "web",
         "tui",
         "spec"
       ],
@@ -440,7 +430,6 @@
       "sha": "c77613c4b1df7de006e8fd3eb45f1f5d666f6779",
       "date": "2026-12-20",
       "areas": [
-        "web",
         "tui",
         "spec"
       ],
@@ -462,7 +451,6 @@
       "sha": "35304854d2145c65a23d011de3d12b31883adfa0",
       "date": "2026-12-20",
       "areas": [
-        "web",
         "tui",
         "spec"
       ],
