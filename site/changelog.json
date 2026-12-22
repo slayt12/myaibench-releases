@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:12:01.572Z",
-  "entries_sha256": "e5f36301db11327b155d3cf8544fd790a47a68ba6698facac4d53c2b23c759a8",
+  "generated_at": "2026-12-22T22:17:41.283Z",
+  "entries_sha256": "b380a07f54863140eef33a82a4de0a97b6f9fb286810ebb24356a3211a91c127",
   "entries": [
+    {
+      "sha": "cde28f4e7729698a41bc13e7fa0ffcccc7f302d9",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "tui: folder-browser render test uses the platform path separator",
+      "body_lines": []
+    },
     {
       "sha": "074800fdd4674df4dafb8dd203686c191370f113",
       "date": "2026-12-22",
