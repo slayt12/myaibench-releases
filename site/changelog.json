@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-22T21:36:45.050Z",
-  "entries_sha256": "53544fe123a6831659f8e2b50039fb7534fb1678f3e07a73389a91df802a6727",
+  "generated_at": "2026-12-22T21:39:30.691Z",
+  "entries_sha256": "06f059a264bc87ef0c555152e6e7febcb1df28722b81b4dc5c202f8e273c74ec",
   "entries": [
+    {
+      "sha": "366e208b5bead11a7093d21fc44891883210160f",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench: choose a folder and pick your model from a list",
+      "body_lines": [
+        "No more typing full paths when the scan finds nothing: press f on the Model screen (managed llama.cpp or Strata) to browse folders, see how many models each holds, and press Enter on a model to use it. Press s in the browser to remember the folder: it is scanned from now on and the browser opens there next time. The Settings screen's model_dirs line offers the same. New `myaibench models [--dir DIR]` prints what the model scan finds, as a table."
+      ]
+    },
     {
       "sha": "687d3feb06bdd8d82cd2ec535f67966b383c7773",
       "date": "2026-12-22",
