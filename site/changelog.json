@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-22T21:49:32.780Z",
-  "entries_sha256": "8e5c410a0579640c65c2d261502ebfc52988a2dfc841ada3c36b95f134144708",
+  "generated_at": "2026-12-22T22:01:16.911Z",
+  "entries_sha256": "85fe13e9babbe7598884e0b5ac40ca175a11ff7f5fefc7ac69c61e398727dab4",
   "entries": [
+    {
+      "sha": "0b8fd2e7df8d096d47634f6bafccc567f08fd201",
+      "date": "2026-12-22",
+      "areas": [
+        "web",
+        "tui"
+      ],
+      "subject": "Website: the AdSense tag is now in every public page's HTML head",
+      "body_lines": [
+        "Google could not verify the site with the code snippet because the tag was added by the browser after load, so the raw HTML Google reads had no tag. The public pages now live in one route group whose layout renders the tag on the server, outside any streaming boundary, while the admin dashboard still never loads it. Also fixes the folder-browser test on Windows, which resolves the home folder from USERPROFILE."
+      ]
+    },
     {
       "sha": "f8916d84cbbb32dc3abb1686113dc49d50c79862",
       "date": "2026-12-22",
