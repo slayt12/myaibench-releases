@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-22T21:24:45.435Z",
-  "entries_sha256": "ef157c72737b93043543b69465398f073483158eadcab72585404f9abf235b9d",
+  "generated_at": "2026-12-22T21:36:45.050Z",
+  "entries_sha256": "53544fe123a6831659f8e2b50039fb7534fb1678f3e07a73389a91df802a6727",
   "entries": [
+    {
+      "sha": "687d3feb06bdd8d82cd2ec535f67966b383c7773",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "Website: a changelog page, and \"what changed\" links from the download, docs and suite pages",
+      "body_lines": [
+        "/changelog lists every change to the website, the myaibench app and the benchmark suite, newest first and grouped by day, with a filter per area and a badge on each app release that links to its GitHub release and the download page. The list is generated from the project's commit history after each build, so it is always current. The footer links it as \"What's new\"; the download page links the app's changes, the suite page the suite's."
+      ]
+    },
+    {
+      "sha": "e8f9755baf1d3775ecac0d1de90f12462b257b1e",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "Website: see who uploaded each run, and browse users by published runs",
+      "body_lines": [
+        "Every run table and run page now names the uploader and links to their user page; sample runs read \"sample data\" and runs kept after an account was deleted read \"anonymous\". New Users page lists everyone who has published runs, by number of public runs, with their models, machines, last upload and sign-up date. Each user page shows their counts and all their public runs, sortable and paged. /benchmarks?user=<id prefix> filters any run view to one uploader. The privacy page explains what the Users page shows about you."
+      ]
+    },
     {
       "sha": "f7240ffd4825c54a8167b4e40e854444841987c8",
       "date": "2026-12-22",
@@ -31,8 +53,7 @@
         "tui"
       ],
       "subject": "tui: fix Windows clippy failure in agent tests (imports used only by the Unix parity test)",
-      "body_lines": [],
-      "tui_release": "0.2.0"
+      "body_lines": []
     },
     {
       "sha": "e9dd386ce30b2e1130417b9102c7aa5a2260bb80",
