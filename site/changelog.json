@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-22T22:57:50.311Z",
-  "entries_sha256": "1e80a0d12ce7c1f511dca0258fc1eb19d49dbff28f231d9bd93eaf320fcd3fdb",
+  "generated_at": "2026-12-22T23:08:18.748Z",
+  "entries_sha256": "96fe3c4a0e79d71eed574a406006b0c861320e79f4f5275f0118327f65c74c80",
   "entries": [
+    {
+      "sha": "ec310aaabcedb5e3cb2ba557cc4ea242cfcb1b82",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "Website: step-by-step \"build it from source\" instructions on the download page",
+      "body_lines": [
+        "The download page now walks through building myaibench yourself: install Rust, download the release's source archive and check its SHA-256, unpack and build with cargo, install it, run the tests. The steps show for every release; the archive link and hash appear for releases that ship one (0.2.2 and later)."
+      ]
+    },
     {
       "sha": "ef23a86d9e857b5f7973733e382940901608fad3",
       "date": "2026-12-22",
@@ -11,7 +22,8 @@
       "subject": "myaibench 0.2.2: the first release with a source archive",
       "body_lines": [
         "No change to the app itself; this release exists so that the source archive is published alongside the executables."
-      ]
+      ],
+      "tui_release": "0.2.2"
     },
     {
       "sha": "f1f022049deb81a9d9e3adc8f45890da9cfae8db",
