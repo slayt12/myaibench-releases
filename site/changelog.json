@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-22T22:01:16.911Z",
-  "entries_sha256": "85fe13e9babbe7598884e0b5ac40ca175a11ff7f5fefc7ac69c61e398727dab4",
+  "generated_at": "2026-12-22T22:07:42.286Z",
+  "entries_sha256": "80db2c744861f2975ed3b429c1ddd4bb0f60c8390fe20ab704036bd264f4b3ba",
   "entries": [
+    {
+      "sha": "5a19f7eadb2bf9a5e002077c5eb182323875e702",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench: the home folder follows HOME / USERPROFILE on every platform",
+      "body_lines": [
+        "The folder browser's fallback and `~` expansion now take the home directory from the environment first, so sandboxes and tests can redirect it on Windows too."
+      ]
+    },
     {
       "sha": "0b8fd2e7df8d096d47634f6bafccc567f08fd201",
       "date": "2026-12-22",
