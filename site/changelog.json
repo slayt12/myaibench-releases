@@ -1,0 +1,417 @@
+{
+  "generated_at": "2026-12-22T21:24:45.435Z",
+  "entries_sha256": "ef157c72737b93043543b69465398f073483158eadcab72585404f9abf235b9d",
+  "entries": [
+    {
+      "sha": "f7240ffd4825c54a8167b4e40e854444841987c8",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "Website: pages use the full width of the nav bar, and widen on large screens",
+      "body_lines": [
+        "Every page now lays its body out inside the same container as the header, so content starts under the \"myaibenchmark\" brand and ends at the sign in/out button; on screens 1536 px and wider the site grows from 1280 px to 1536 px. The download, docs and privacy pages no longer cap their width, which removes the sideways scrollbar on the download table on desktop. `npm run check:layout` verifies the rule in headless Chromium."
+      ]
+    },
+    {
+      "sha": "457d40104c008ba9619a13e99724c2e5ad35ce1b",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench agent: the 413 answer now reaches clients on Windows",
+      "body_lines": [
+        "An oversized request body is read and discarded (up to 8 MiB) before the agent replies 413 with \"connection: close\", so the client sees the refusal instead of a reset connection. The test that runs the stand-in Blender script is Unix-only, like the parity test, because Windows cannot execute a shell script."
+      ]
+    },
+    {
+      "sha": "649cf8ae5d58ccc8feaa63e74b913f4bd3cb3bd6",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "tui: fix Windows clippy failure in agent tests (imports used only by the Unix parity test)",
+      "body_lines": [],
+      "tui_release": "0.2.0"
+    },
+    {
+      "sha": "e9dd386ce30b2e1130417b9102c7aa5a2260bb80",
+      "date": "2026-12-22",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "Suite 1.1.0: remote engines, Blender/SolidCraft tool benchmarks, agent, images, mouse, theme, AdSense",
+      "body_lines": [
+        "Web",
+        "- Theme follows the device: three states (system/light/dark) in one pre-paint script that also listens to prefers-color-scheme and storage events; toggle cycles them.",
+        "- New run mode \"remote\"; suite 1.1.0 validated by hash with 1.0.0 archived and still accepted; quality_score leaves optional benchmarks out; per-task stats (results.tasks).",
+        "- Task renders: PUT /api/v1/runs/<id>/images/<benchmark>/<task> stores one PNG per tool task as bytea (run_images, cascade delete); GET /runs/<id>/images/.../<task>.png serves it immutable with an ETag; run page shows a card per task; admin tile with image bytes.",
+        "- Migration 0007_tool_benchmarks (run_images, results.tasks, runs.blender_pct/cad_pct).",
+        "- /docs: remote servers, benchmarking across machines, optional tool benchmarks; /suite shows the tool tasks and checklists; filters/sort/columns for blender and cad.",
+        "- Google AdSense loader (production only, never on admin paths) + public/ads.txt; privacy page gains an Advertising section.",
+        "- Download page lists only the executables (archives via picker, stable links, GitHub).",
+        "Spec",
+        "- suite 1.1.0: optional blender (b01 bicycle/horse, b02 goblin/coins, animated) and cad (k01 bottle, k02 heat sink) benchmarks scored by deterministic checklists; 1.0.0 in spec/archive; schema: mode remote, engine.remote_host, results[].tasks with images; spec/AGENT.md documents the myaibench agent; spec/examples/cad holds verified scripts.",
+        "TUI 0.2.0",
+        "- Remote mode: --remote host[:port]|URL, engine identification over the six engines' endpoints, default-port probing, hardware from --hardware-file or the agent, no local sampling, remote_host and network notes in the submission, remembered servers.",
+        "- Optional tool benchmarks (--run-tools): Blender via an embedded bpy harness, SolidCraft via solidcraft-cli run/eval/snapshot, local or through the agent; one 800x600 render per task uploaded after the run (--no-images opts out; upload retries missing ones).",
+        "- myaibench agent: token-protected LAN helper (hyper) serving hardware, sampling and the two tools; one job at a time, body and time limits.",
+        "- Mouse support: click/double-click/wheel/right-click, clickable footer hints and fields, --no-mouse and config \"mouse\": false, capture released on exit and panic."
+      ]
+    },
+    {
+      "sha": "942755a3fdf7a4dad5f5a18bbce749b827eb54ca",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "web: phone and tablet layout",
+      "body_lines": [
+        "Header: a Menu button below 640px opens the links as a row under the header (closes itself on navigation); inline links mark the current section. Tables: shared .scroll-x wrapper with edge shadows, first column pinned while figures scroll, hardware cells capped so long GPU names wrap to two lines; download table keeps file names on one line and adds a copy button for the hash. Headline figures wrap instead of truncating; long identifiers break anywhere. Touch screens get 16px inputs (no iOS focus zoom) and larger tap targets. scripts/check-overflow.mjs (npm run check:mobile) drives headless Chromium over the DevTools protocol and fails on any sideways overflow at 360-1024px."
+      ]
+    },
+    {
+      "sha": "c51e5e752c7cf406e95e7708c9c5b2eb71ac38e5",
+      "date": "2026-12-22",
+      "areas": [
+        "web",
+        "tui"
+      ],
+      "subject": "Known parameter counts for families without a size token (Qwen3.8 Flash Next = 125B)",
+      "body_lines": [
+        "The TUI and the Hub catalogue sync both fell back to tensor sums for names that carry no size token; gguf::known_params / lib/hf/known-params.ts now supply the published figure from the model card."
+      ]
+    },
+    {
+      "sha": "62736723507bc6e2c150598ea3e27db894653033",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "web: Google Tag Manager (GTM-P4QBN957) on production pages",
+      "body_lines": [
+        "@next/third-parties GoogleTagManager mounted from the root layout, production deployment only (GTM_CONTAINER_ID overrides, =off disables), skipped on admin-dashboard paths via the path filter now shared with Vercel Analytics. Privacy page: Google Analytics cookies, processing and opt-out."
+      ]
+    },
+    {
+      "sha": "3e225372c0142550f23e906652d6f7f37801865c",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "tui 0.1.4: E2E pass 1 fixes",
+      "body_lines": [
+        "- model scan skips a Strata data tree (models/ + packs/), so pack components (trunks, PLE parts, tier GGUFs) no longer show up as llama.cpp models",
+        "- Review and --print-plan show --port <port> instead of a port that is not used",
+        "- browser-open result is reported: without a display the Account/Upload screens and `login` say to open the URL rather than claiming a window opened",
+        "- headless output puts the projector line under a '== Launch plan' header"
+      ],
+      "tui_release": "0.1.4"
+    },
+    {
+      "sha": "c91fc165b97a911b02f022badc8b03b425337593",
+      "date": "2026-12-21",
+      "areas": [
+        "web"
+      ],
+      "subject": "web: sort headers use title instead of aria-label",
+      "body_lines": [
+        "Lighthouse flagged label-content-name-mismatch on the sort links because the accessible name (\"Sort by Generation\") did not contain the visible text."
+      ]
+    },
+    {
+      "sha": "714a48b3b5accf8d6fcdb06ef01523a9327b65c9",
+      "date": "2026-12-21",
+      "areas": [
+        "web"
+      ],
+      "subject": "Run page: show the context window the run was served with",
+      "body_lines": []
+    },
+    {
+      "sha": "5f59798bbfcf7461704c02accacdc9df24057a06",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "Benchmarks page: attribute filters and column picker; TUI 0.1.3 reports context window and loads the projector",
+      "body_lines": [
+        "Web: migration 0006 adds context_tokens, reasoning/coding/structured_pct on runs and context_length on models (backfilled from results, submissions and settings). /benchmarks gains min/max filters (quality, per-benchmark accuracy, launched and model context, parameters) and a cols= column picker; sort by any shown column.",
+        "TUI: engine.context_window_tokens read back from the server (per-slot n_ctx for llama.cpp, Strata max_context, vLLM max_model_len, Ollama num_ctx) else the setting; managed llama.cpp runs apply an mmproj*.gguf found beside the model (opt out with mmproj=none or mmproj_auto=false); hidden --print-plan prints the launch plan."
+      ],
+      "tui_release": "0.1.3"
+    },
+    {
+      "sha": "e231b70c0742a3c1613971ab7f3a0fc323dc8eaa",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "Strata: a variant word in the build (abliterated, Uncensored) names a different model",
+      "body_lines": [
+        "GSQ-RCO-Q4_K_S-abliterated was recorded as a quantisation of Qwen4-35B-A3B; it is now Qwen4-35B-A3B-abliterated at GSQ-RCO-Q4_K_S, with the published size (35B) filled in for catalogue packs."
+      ]
+    },
+    {
+      "sha": "02a1e1665138ea7976ec64f5ac00d97c990a5aac",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "spec"
+      ],
+      "subject": "Publish the suite prompts at /suite and as raw downloads",
+      "body_lines": [
+        "Every prompt, system message and quality task is rendered verbatim, with expected answers in a collapsed block (they already ship in the client). GET /api/v1/suite and /api/v1/suite/corpus serve the exact files, hash-stable."
+      ]
+    },
+    {
+      "sha": "523becd3129d5bf956a4c3a54485939f665fb260",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "Model identity by Hugging Face hash; Hub catalogue of the top GGUF repos; TUI 0.1.2",
+      "body_lines": [
+        "TUI: after a run (never during timing) the model file's SHA-256 is taken from the Ollama or Hugging Face cache blob name, or computed with --hash-model, and compared locally with the lfs.oid of candidate Hub repos; the match goes up as hf_repo, hf_path, hf_verified. The hash never leaves the machine; the local hf token is used only against huggingface.co and only for gated repos the account has accepted. --no-hf-lookup opts out; hidden model-info subcommand runs the same step on a file.",
+        "Web: migration 0005 adds hf_path, hf_verified, sha256, legacy_identity_key and the catalogue columns. Verified uploads get the identity hf:<repo>/<path>; a legacy row for the same model is upgraded in place so existing runs stay attached; the server re-checks against the Hub where it can (gated repos mask hashes). Model and run pages show the verification. Daily sync (04:17 UTC) of the 100 most-downloaded GGUF repos seeds every quant with its Hub hash so later uploads land on the seeded row; /models lists them with a no-benchmarks-yet state. Footer links to the API docs instead of the raw version endpoint."
+      ],
+      "tui_release": "0.1.2"
+    },
+    {
+      "sha": "bf44e2ae1df9655d5e2a3be007cc0c471d7e5079",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "TUI 0.1.1: leave integrated GPUs out of the power sum; report published parameter counts",
+      "body_lines": [
+        "- On an APU the amdgpu hwmon sensor is the whole package, so adding the Radeon 610M to the RTX 6000 Ada's board power overstated every run on this machine (320-340 W against a 300 W cap). GPUs with under 4 GiB of VRAM, or none, no longer count towards power.",
+        "- GGUF parameter counts prefer general.parameter_count, then the size label or name (35B-A3B, 0.6B, 95B); the tensor-element sum, which also counts MTP heads and projectors (56.4B for Qwen4-35B-A3B Q4_K_M), is the fallback."
+      ],
+      "tui_release": "0.1.1"
+    },
+    {
+      "sha": "771d4ccba0e8c36a908b9609a098adcdb46ae9ef",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "tui"
+      ],
+      "subject": "Strata names catalogue models from the plan; beta notice; publish releases to the public repo",
+      "body_lines": [
+        "- Strata: the plan's model row names the build (NemoChonk-Nano-95B-A7B, Strata Ultra) where the picker knew only family and build; the download verdict reads the plan's own download row, so a drafting note that mentions a download no longer blocks a run. Verified on Strata 0.2.37.",
+        "- Landing page: beta badge and a short notice with the contact address.",
+        "- TUI workflow publishes tui-v* builds to slayt12/myaibench-releases (this repo is private, so its own releases are not downloadable); docs and the Vercel RELEASES_GITHUB_REPO follow."
+      ],
+      "tui_release": "0.1.0"
+    },
+    {
+      "sha": "5840d9088be17d5e0860d6277576a83280f8b9c8",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "Strata: give each local model its own preset name and label",
+      "body_lines": [
+        "Strata names a saved launch after the mapped build and context, so a second custom build of the same family was refused. Found running two Inkling 2 Mini builds back to back."
+      ]
+    },
+    {
+      "sha": "da7778f13377d9d06e3cbb0c427054c86d3fb8e4",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "spec"
+      ],
+      "subject": "Admin dashboard, site settings and Strata support on the web",
+      "body_lines": [
+        "- Owner-only dashboard behind a secret path (ADMIN_DASHBOARD_PATH) for admins named in ADMIN_EMAILS who signed in with Google; everyone else gets the ordinary 404. Runs, reports, users, deletions, catalogue, settings and an audit log (migration 0004).",
+        "- Account suspension, upload pause, minimum client version, maintenance banner.",
+        "- Engine id 'strata' accepted, labelled and documented."
+      ]
+    },
+    {
+      "sha": "9829178fa73f3800248fe34310451ceee136bcb7",
+      "date": "2026-12-21",
+      "areas": [
+        "tui",
+        "spec"
+      ],
+      "subject": "Add Strata as an engine; keep local paths out of uploads; default to www host",
+      "body_lines": [
+        "- Strata (github.com/Niko1221/Strata): catalogue, managed launch/stop via 'strata launch', attached mode, plan check that refuses silent downloads.",
+        "- Shard folders are described by their first GGUF shard; version is the CLI release plus the engine component.",
+        "- Absolute path values in launch_command and extra_args are reduced to file names before upload.",
+        "- Default API URL is https://www.myaibenchmark.com; stored logins work for either host."
+      ]
+    },
+    {
+      "sha": "e775055a4eb547a21a37111b9f850c1a91a7ddbc",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "TUI: name AMD and Intel GPUs from pci.ids",
+      "body_lines": [
+        "Integrated graphics without a sysfs product name were shown by bare PCI id (\"AMD GPU 0x164e\"); they now get their model name (\"AMD Radeon 610M\")."
+      ]
+    },
+    {
+      "sha": "1d7574148ecef4032c92eb0db888bc0425e3341b",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "Use myaibenchmark.com as the site domain",
+      "body_lines": []
+    },
+    {
+      "sha": "661cb1e8e2a2886991979146ca92a0dced2eba2c",
+      "date": "2026-12-21",
+      "areas": [
+        "web"
+      ],
+      "subject": "Keep a hash of the email with account-deletion records",
+      "body_lines": [
+        "So a record can still be matched to an address after the account is gone. Privacy policy updated to say so."
+      ]
+    },
+    {
+      "sha": "e1302de4c565394432dee0bd039220e6b2804c49",
+      "date": "2026-12-21",
+      "areas": [
+        "web"
+      ],
+      "subject": "Analytics, privacy policy, account deletion and SEO",
+      "body_lines": [
+        "Vercel Web Analytics in the layout. /privacy page describing what the site stores. Account deletion: requested on the account page, carried out 30 days later by a daily job, cancellable, with the choice to delete or anonymise runs and the request IP recorded.",
+        "SEO: per-page titles, descriptions and canonicals, metadata in <head> for Googlebot, JSON-LD, breadcrumbs, real 404s for unknown pages, sitemap without sample or hidden runs, per-page OG images."
+      ]
+    },
+    {
+      "sha": "e64529d12799454510256eee2fd8f54dbad34288",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "TUI: keep the remember-folder hint on one line for long paths",
+      "body_lines": [
+        "Long temp paths on macOS and Windows wrapped the footer and cut the hint off, which failed a layout test there."
+      ]
+    },
+    {
+      "sha": "b02af307a0cb467d5225e98c371733ce542c5029",
+      "date": "2026-12-21",
+      "areas": [
+        "web"
+      ],
+      "subject": "Wire the web app to Neon",
+      "body_lines": [
+        "neon init/deploy config, attachDatabasePool for Vercel Fluid compute, and migrations over the direct (unpooled) connection."
+      ]
+    },
+    {
+      "sha": "88c91c8e3384158f4e511df0e83f924465b33bfa",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "Fix CI on macOS and Windows",
+      "body_lines": [
+        "macOS: drop an import clippy flags as unused there. Windows: force LF checkouts so the embedded corpus keeps the SHA-256 the suite expects."
+      ]
+    },
+    {
+      "sha": "9473fdf80cdb43b5288fb67dac935281d8702970",
+      "date": "2026-12-21",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "API keys, download page and TUI self-update",
+      "body_lines": [
+        "Web: user-created API keys on the account page (up to 5, with name, description, expiry and trusted IPs/CIDRs), distinct token_expired and ip_not_allowed errors, a Download page, install scripts, and a public latest-release endpoint backed by GitHub Releases. Docs page rewritten.",
+        "TUI: myaibench update with off/notify/install auto-update modes (SHA-256 verified), MYAIBENCH_API_KEY and login --api-key, API-key handling on the Account and Upload screens. Release workflow now also publishes raw binaries and SHA256SUMS."
+      ]
+    },
+    {
+      "sha": "35b2a9ca942f9755f330e97cb1a4a44b745dd1c3",
+      "date": "2026-12-21",
+      "areas": [
+        "tui"
+      ],
+      "subject": "TUI: Account screen to link, check and unlink an account",
+      "body_lines": []
+    },
+    {
+      "sha": "c77613c4b1df7de006e8fd3eb45f1f5d666f6779",
+      "date": "2026-12-20",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "Harder quality tasks, correct prompt sizes, TUI usability fixes",
+      "body_lines": [
+        "Suite: 30 reasoning questions and longer code traces with computed answers, larger token budgets for reasoning models, corpus sized so the prompt tests are about 4k and 16k tokens. TUI: ~ expansion, configurable model folders, readable model list, accurate changed-settings count, aligned engine list, task progress on quality benchmarks, optional reply transcript."
+      ]
+    },
+    {
+      "sha": "b965ac60e8cdeaf2653481808b257752aaa0a329",
+      "date": "2026-12-20",
+      "areas": [
+        "web"
+      ],
+      "subject": "Allow opening the dev server from LAN hosts listed in DEV_ALLOWED_ORIGINS",
+      "body_lines": []
+    },
+    {
+      "sha": "35304854d2145c65a23d011de3d12b31883adfa0",
+      "date": "2026-12-20",
+      "areas": [
+        "web",
+        "tui",
+        "spec"
+      ],
+      "subject": "Add myaibench TUI, CI workflow; tolerant answer marker; docs corrections",
+      "body_lines": []
+    },
+    {
+      "sha": "32b1677d749f19671bc1025c84a20dd743926664",
+      "date": "2026-12-20",
+      "areas": [
+        "web",
+        "spec"
+      ],
+      "subject": "Add web app: browse, compare, accounts, device login and upload API",
+      "body_lines": []
+    },
+    {
+      "sha": "f7fc8c1e788e7e5749f3fe55b4db4f0a18d6b841",
+      "date": "2026-12-20",
+      "areas": [
+        "spec"
+      ],
+      "subject": "Add engine settings catalogues, README; send concurrency benchmark without a seed",
+      "body_lines": []
+    },
+    {
+      "sha": "a20e7766fa364734afa8bb5b9adb29c984f6785e",
+      "date": "2026-12-20",
+      "areas": [
+        "spec"
+      ],
+      "subject": "Add shared spec: submission schema, suite v1, engine catalogue schema, API contract",
+      "body_lines": []
+    }
+  ]
+}
