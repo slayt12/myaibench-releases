@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:07:42.286Z",
-  "entries_sha256": "80db2c744861f2975ed3b429c1ddd4bb0f60c8390fe20ab704036bd264f4b3ba",
+  "generated_at": "2026-12-22T22:12:01.572Z",
+  "entries_sha256": "e5f36301db11327b155d3cf8544fd790a47a68ba6698facac4d53c2b23c759a8",
   "entries": [
+    {
+      "sha": "074800fdd4674df4dafb8dd203686c191370f113",
+      "date": "2026-12-22",
+      "areas": [
+        "tui"
+      ],
+      "subject": "tui: folder-browser mouse test uses the platform path separator",
+      "body_lines": []
+    },
     {
       "sha": "5a19f7eadb2bf9a5e002077c5eb182323875e702",
       "date": "2026-12-22",
