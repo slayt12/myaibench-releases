@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-23T01:07:10.381Z",
-  "entries_sha256": "41ee9c46fbaa96dd8456d75e2a62344a20ecedc6ce9cf4fcf927b44cd4302709",
+  "generated_at": "2026-12-23T01:27:09.298Z",
+  "entries_sha256": "22c5c88d080edceb5ed5afdcd63e3de429fb7d1d87c184acff6a517c7ef9a8b7",
   "entries": [
+    {
+      "sha": "05f9aa3df497217c604bea3f12fb08a59ba45b82",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "Google sign-in also links to the account that already holds your verified email",
+      "body_lines": [
+        "- Signing in with Google into an account created by GitHub (or an emailed link) with the same verified address now works instead of failing with \"already linked to a different sign-in method\".",
+        "- Both Google and GitHub are refused unless the provider confirms the email as verified; the error message says so."
+      ]
+    },
     {
       "sha": "ab3ff52d6987063deee5d0495cf355fe2debdf8f",
       "date": "2026-12-22",
