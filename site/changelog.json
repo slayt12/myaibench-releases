@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-22T23:08:18.748Z",
-  "entries_sha256": "96fe3c4a0e79d71eed574a406006b0c861320e79f4f5275f0118327f65c74c80",
+  "generated_at": "2026-12-23T01:07:10.381Z",
+  "entries_sha256": "41ee9c46fbaa96dd8456d75e2a62344a20ecedc6ce9cf4fcf927b44cd4302709",
   "entries": [
+    {
+      "sha": "ab3ff52d6987063deee5d0495cf355fe2debdf8f",
+      "date": "2026-12-22",
+      "areas": [
+        "web"
+      ],
+      "subject": "Sign in with GitHub, linked to your existing account by verified email",
+      "body_lines": [
+        "- A GitHub sign-in whose verified primary email matches an account created with Google or an emailed link signs into that account instead of failing with \"already linked to a different sign-in method\".",
+        "- GitHub accounts without a verified primary email are refused, and the sign-in page explains why.",
+        "- The account page lists your sign-in methods.",
+        "- Admin rights still require a Google sign-in."
+      ]
+    },
     {
       "sha": "ec310aaabcedb5e3cb2ba557cc4ea242cfcb1b82",
       "date": "2026-12-22",
