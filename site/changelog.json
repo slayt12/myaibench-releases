@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:16:43.444Z",
-  "entries_sha256": "50f16724fe0253c6aff062f19b866b0eab1a62d93408a8d25a7bff72b7eaf9e9",
+  "generated_at": "2026-12-23T22:23:14.799Z",
+  "entries_sha256": "209e767753d825faec9ff036dab6251f2ade3d06fe5cc4f7d87f93eb28081aff",
   "entries": [
+    {
+      "sha": "823ea804a9349e191b81ec3fa788a8f802fde96c",
+      "date": "2026-12-23",
+      "areas": [
+        "tui"
+      ],
+      "subject": "The \"more above\" sign stays visible when a panel's title fills its border",
+      "body_lines": [
+        "- In the folder browser a long folder path used the whole top border, so the sign that the list is scrolled down had no room and was left out. Its short form now replaces the end of the title instead."
+      ]
+    },
     {
       "sha": "c38287946ab06b91b0d09445f646d909b6983300",
       "date": "2026-12-23",
