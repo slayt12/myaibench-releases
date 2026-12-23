@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-23T22:23:14.799Z",
-  "entries_sha256": "209e767753d825faec9ff036dab6251f2ade3d06fe5cc4f7d87f93eb28081aff",
+  "generated_at": "2026-12-23T23:08:02.031Z",
+  "entries_sha256": "86dbbf427cbcf49f79e527959ea01671b8ea665742169fe1aaad79c3c92f9b9c",
   "entries": [
+    {
+      "sha": "fa5827cddcde40a9d8811e1821ca42b47371c28c",
+      "date": "2026-12-23",
+      "areas": [
+        "web"
+      ],
+      "subject": "The benchmarks page opens with no filter",
+      "body_lines": [
+        "- /benchmarks now lists runs of every suite version when you arrive, with the version shown on each row, instead of only the newest version.",
+        "- \"Suite version\" in the filters narrows it to one version; figures of different versions are not comparable, and model, hardware and user pages still rank one version at a time."
+      ]
+    },
     {
       "sha": "823ea804a9349e191b81ec3fa788a8f802fde96c",
       "date": "2026-12-23",
@@ -11,7 +23,8 @@
       "subject": "The \"more above\" sign stays visible when a panel's title fills its border",
       "body_lines": [
         "- In the folder browser a long folder path used the whole top border, so the sign that the list is scrolled down had no room and was left out. Its short form now replaces the end of the title instead."
-      ]
+      ],
+      "tui_release": "0.4.0"
     },
     {
       "sha": "c38287946ab06b91b0d09445f646d909b6983300",
