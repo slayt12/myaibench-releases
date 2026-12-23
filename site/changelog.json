@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-23T01:27:09.298Z",
-  "entries_sha256": "22c5c88d080edceb5ed5afdcd63e3de429fb7d1d87c184acff6a517c7ef9a8b7",
+  "generated_at": "2026-12-23T22:16:43.444Z",
+  "entries_sha256": "50f16724fe0253c6aff062f19b866b0eab1a62d93408a8d25a7bff72b7eaf9e9",
   "entries": [
+    {
+      "sha": "c38287946ab06b91b0d09445f646d909b6983300",
+      "date": "2026-12-23",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.4.0: step tabs, scrolling, long prefill, thinking levels per model",
+      "body_lines": [
+        "- The steps are tabs along the top (Welcome, Engine, Model, Settings, Review, Run, Results, Upload); click a finished step to go back to it.",
+        "- Every screen scrolls when the terminal is too short: a scroll bar on the panel's edge and \"more\" markers show there is hidden content. Mouse wheel, PgUp/PgDn, Home/End. Below 30x8 a \"terminal too small\" message is shown.",
+        "- Suite 1.3.0 with the new \"Long prefill\" benchmark: the time to take in a prompt filling about 80 % of your context size (32k, 64k, 128k or 256k).",
+        "- Review warns when the model will probably not fit in the free GPU memory (llama.cpp would quietly run it on the CPU), and stays readable at 80x24.",
+        "- Thinking: Settings offers the levels the selected model really has, and every run records the level used and whether it was your choice or a default.",
+        "- Model files are identified from a known-model index by hash, without a search on Hugging Face.",
+        "- GPU panel with a warning when a GPU is already busy, a GPU picker, past results in the app and on the command line, drag to select and copy text, saved model folders, and any OpenAI-compatible server by address (local results only).",
+        "- A cancelled run with finished benchmarks is kept as a partial run (not uploadable). A tool benchmark whose model reply has no script now says so and scores 0 without starting the tool.",
+        "- Machine-only settings (port, host, logging) and credentials are stripped from uploads, including runs saved by older versions.",
+        "- Fixes: CPU-only runs are no longer labelled cuda, output piped into a closed reader no longer crashes, Hugging Face cache files are recognised through symlinked blob stores."
+      ]
+    },
+    {
+      "sha": "cf376f49220e7a3410e8820e99ee67d848687ab5",
+      "date": "2026-12-23",
+      "areas": [
+        "web"
+      ],
+      "subject": "Website: long prefill on run pages, thinking levels, shorter docs, suite 1.3.0",
+      "body_lines": [
+        "- Run pages show a \"Long prefill\" figure beside the headline figures: the time to take in a prompt filling about 80 % of the context, with tokens, speed and context size. Compare only ranks prefill between runs of one context size.",
+        "- Results are listed and ranked per suite version (newest by default, with a version filter); runs of different versions are never ranked together.",
+        "- Run pages show the thinking level used and whether it was your choice or a default; model pages list the levels a model supports. Listings can filter by thinking level, and runs at different levels are separate configurations.",
+        "- A known-model index at /api/v1/models/index (the 100 most downloaded and 100 trending GGUF repositories, with file hashes and thinking levels) lets myaibench identify a model file without searching.",
+        "- The docs page is rewritten around operating myaibench screen by screen, with a contents column that follows your position and collapsible sections, so it opens about ten times shorter. Existing links into the page still work.",
+        "- Machine-only settings (port, host, logging) and anything that looks like a credential are removed from uploads and hidden on runs already stored.",
+        "- Fixes: sign-in lookup, cross-version ranking with suite=all, and the suite fallback after the ranking cap.",
+        "Before deploying: apply migrations 0008_suite_version_index and 0009_thinking_levels to the database."
+      ]
+    },
+    {
+      "sha": "61d75eac258e6e34162587a0d0ab3682a4f3b94f",
+      "date": "2026-12-23",
+      "areas": [
+        "spec"
+      ],
+      "subject": "Suite 1.3.0: a long-prefill benchmark, and thinking levels recorded per model",
+      "body_lines": [
+        "- New benchmark \"Long prefill\": how long the engine takes to take in a prompt that fills about 80 % of the context. There is one fixed prompt per context size (32k, 64k, 128k, 256k), so every run at one size reads the same text; figures compare only between runs of the same size.",
+        "- Suite 1.2.0 added \"Generation after a long prompt\" and a conditions line per performance figure. Suites 1.0.0, 1.1.0 and 1.2.0 stay accepted, and their prompts are unchanged.",
+        "- Runs record the thinking level that was actually used and where it came from (your choice, the model's default or the engine's default).",
+        "- A table of thinking levels per model family, taken from model cards and chat templates, plus rules to read the levels from any chat template.",
+        "- A known-model index (file hashes of popular GGUF repositories) so a model file can be identified without searching.",
+        "- Engine settings that only describe your machine (port, host, logging) are marked so they are never uploaded."
+      ]
+    },
     {
       "sha": "05f9aa3df497217c604bea3f12fb08a59ba45b82",
       "date": "2026-12-22",
