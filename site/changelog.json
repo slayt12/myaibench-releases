@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-23T23:08:02.031Z",
-  "entries_sha256": "86dbbf427cbcf49f79e527959ea01671b8ea665742169fe1aaad79c3c92f9b9c",
+  "generated_at": "2026-12-24T00:24:34.874Z",
+  "entries_sha256": "07f27df57d5ddf1e93d0f96a4a64ef75034f8dee820f5fad522f53d0dd249a20",
   "entries": [
+    {
+      "sha": "c0e06d83dd76ae38b1c43474d7b341daa1a8bccb",
+      "date": "2026-12-23",
+      "areas": [
+        "web",
+        "tui"
+      ],
+      "subject": "Apache License 2.0 for the whole project",
+      "body_lines": [
+        "- LICENSE and NOTICE at the repository root; the TUI and web manifests now declare Apache-2.0 (the TUI crate said MIT before).",
+        "- Every release carries the license: the per-platform archives, the source archive and the public myaibench-releases repository.",
+        "- READMEs and the site footer link to it."
+      ]
+    },
     {
       "sha": "fa5827cddcde40a9d8811e1821ca42b47371c28c",
       "date": "2026-12-23",
