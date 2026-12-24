@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-24T17:29:18.202Z",
-  "entries_sha256": "f14536bdbe803884a54100201eab2248128642ed1dc53c0a90a402e15df4f62c",
+  "generated_at": "2026-12-24T21:09:53.419Z",
+  "entries_sha256": "34239300910c06657c58508bdc5000ee8a2334aab3ab9dead6f391da30081120",
   "entries": [
+    {
+      "sha": "7a16d53a8e465432a5dfabea66afb8cf3db8bcee",
+      "date": "2026-12-24",
+      "areas": [
+        "web"
+      ],
+      "subject": "Limits on device-code tries, run reports and emailed sign-in links",
+      "body_lines": [
+        "- Approving or denying device logins: 20 per 15 minutes per account, so codes cannot be guessed.",
+        "- Reporting runs: 30 per hour per account; reporting a run that does not exist no longer shows an error page.",
+        "- Emailed sign-in links (where enabled): 3 per address and 10 per visitor per 15 minutes.",
+        "- README: how admin sign-in, the security headers and the limits work."
+      ]
+    },
+    {
+      "sha": "dfe22ace60b35c1d4ceda4daf0a88f66c2fb0126",
+      "date": "2026-12-24",
+      "areas": [
+        "web"
+      ],
+      "subject": "Request limits are exact when requests arrive together",
+      "body_lines": [
+        "- A burst of simultaneous uploads or login starts could pass the hourly limit, because each request counted before the others were recorded. Requests for one limit are now counted one after another."
+      ]
+    },
+    {
+      "sha": "06f0f266371c879c57f0d24a2962988af3c92166",
+      "date": "2026-12-24",
+      "areas": [
+        "web"
+      ],
+      "subject": "Security headers on every response",
+      "body_lines": [
+        "- Pages, API answers and files now say that browsers must not guess content types, must not show the site inside a frame on another site, send only the site's address as referrer, and keep camera, microphone, location, payment and USB off."
+      ]
+    },
+    {
+      "sha": "edcda37ef3c18085e65050a8f311b33dba3d9295",
+      "date": "2026-12-24",
+      "areas": [
+        "web"
+      ],
+      "subject": "Admin rights need a Google sign-in for the current session",
+      "body_lines": [
+        "- An admin address used to count as admin in any session once that account had signed in with Google at some time, so a GitHub sign-in to the same account also opened the dashboard. The session now records how it signed in, and only a Google session is an admin.",
+        "- Admins: sign out and sign in again with Google once after this update; until then the dashboard answers 404."
+      ]
+    },
     {
       "sha": "3d02d05f1b97850019d524ed4846cf03e557364e",
       "date": "2026-12-24",
@@ -11,7 +59,8 @@
       "subject": "The Project Maya launch-command check passes on Windows",
       "body_lines": [
         "- A test expected the interpreter to be named `python`; in a Windows Maya folder it is `python.exe`. Only the test changed."
-      ]
+      ],
+      "tui_release": "0.5.0"
     },
     {
       "sha": "5c7899811092d5ad87bd34a1e1b6c169d78bf4d6",
