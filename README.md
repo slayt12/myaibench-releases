@@ -23,3 +23,7 @@ Or download a file from the [latest release](../../releases/latest) and check it
 `SHA256SUMS`. Keep it current with `myaibench update`.
 
 Docs: https://www.myaibenchmark.com/docs · Issues and questions: support@myaibenchmark.com
+
+## License
+
+myaibench is licensed under the Apache License 2.0 — see `LICENSE` and `NOTICE`. Every release archive carries both files; the source archive `myaibench-v<x.y.z>-source.tar.gz` contains the full source of the app and the benchmark suite.
