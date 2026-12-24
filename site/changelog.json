@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-24T17:20:47.470Z",
-  "entries_sha256": "f9da31df5639c44210e45d921bdc6a66fde8def91055a00b166580fa3f6966ae",
+  "generated_at": "2026-12-24T17:29:18.202Z",
+  "entries_sha256": "f14536bdbe803884a54100201eab2248128642ed1dc53c0a90a402e15df4f62c",
   "entries": [
+    {
+      "sha": "3d02d05f1b97850019d524ed4846cf03e557364e",
+      "date": "2026-12-24",
+      "areas": [
+        "tui"
+      ],
+      "subject": "The Project Maya launch-command check passes on Windows",
+      "body_lines": [
+        "- A test expected the interpreter to be named `python`; in a Windows Maya folder it is `python.exe`. Only the test changed."
+      ]
+    },
     {
       "sha": "5c7899811092d5ad87bd34a1e1b6c169d78bf4d6",
       "date": "2026-12-24",
