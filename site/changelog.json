@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-24T00:24:34.874Z",
-  "entries_sha256": "07f27df57d5ddf1e93d0f96a4a64ef75034f8dee820f5fad522f53d0dd249a20",
+  "generated_at": "2026-12-24T17:20:47.470Z",
+  "entries_sha256": "f9da31df5639c44210e45d921bdc6a66fde8def91055a00b166580fa3f6966ae",
   "entries": [
+    {
+      "sha": "5c7899811092d5ad87bd34a1e1b6c169d78bf4d6",
+      "date": "2026-12-24",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.5.0: yas and Project Maya engines",
+      "body_lines": [
+        "- Two new engines in the engine list and for `--engine`: `yas` and `maya`. myaibench starts and stops them itself, or attaches to one already running (it recognises both at an address without being told).",
+        "- yas: point myaibench at the binary (`MYAIBENCH_YAS_BIN` or `--engine-bin`). Only model files yas can load are offered. yas answers with thinking off unless you choose a level, and the run records that.",
+        "- Project Maya: point myaibench at the Maya folder (`MYAIBENCH_MAYA_DIR` or `--engine-bin`). It lists the models you have already set up with Maya and never runs setup, builds or downloads. It runs from a private copy of your model's configuration, so your own file is never changed.",
+        "- Fixed: a managed run with an API key in the engine settings never sent that key and waited forever on refusals (all engines). With llama.cpp's comma-separated key list, the first key is used.",
+        "- Fixed: a llama.cpp server with an API key or in router mode is listed as running on the Engine screen."
+      ]
+    },
+    {
+      "sha": "34036ced72cd335a6c26fbda82a0f638a975a397",
+      "date": "2026-12-24",
+      "areas": [
+        "spec"
+      ],
+      "subject": "yas and Project Maya are supported engines",
+      "body_lines": [
+        "- Two new engine catalogues: yas (0.3.1) and Project Maya (1.2.38), built from each engine's own help text and source and checked against live servers.",
+        "- Runs may now name `yas` or `maya` as their engine. The suite is unchanged (1.3.0), so results stay comparable with earlier runs.",
+        "- A thinking level reported by the engine itself is recorded as the engine's default."
+      ]
+    },
     {
       "sha": "c0e06d83dd76ae38b1c43474d7b341daa1a8bccb",
       "date": "2026-12-23",
