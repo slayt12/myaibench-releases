@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-24T21:09:53.419Z",
-  "entries_sha256": "34239300910c06657c58508bdc5000ee8a2334aab3ab9dead6f391da30081120",
+  "generated_at": "2026-12-26T16:03:02.845Z",
+  "entries_sha256": "91262af26ccdd15409840c463a4df340ea0eda6e3216027ec60af2144cc1439f",
   "entries": [
+    {
+      "sha": "d3aae2e7a61f9ca7b2192e0e91716c46d04b0336",
+      "date": "2026-12-26",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.6.0: only the GPUs a run used, a prompt-cache check, Basalt and Aether",
+      "body_lines": [
+        "- A run lists only the GPUs it used, not every GPU in the machine. A CPU-only run lists none.",
+        "- Each speed benchmark checks that the engine did not answer from its prompt cache. The prompt prefix every request shares (chat template) is measured per run and not counted; a request still served from cache is retried once, then flagged.",
+        "- Quality tasks record replies with no answer text and replies that ended in a loop. Scores are unchanged.",
+        "- Basalt and Aether servers can be benchmarked in attached mode.",
+        "- Strata: Muse Glimmer 1.5 runs as glimmer:q8_0."
+      ]
+    },
+    {
+      "sha": "92e294ee528e0943a040c6ac6311775e7ce799ed",
+      "date": "2026-12-26",
+      "areas": [
+        "spec"
+      ],
+      "subject": "Runs can flag cache-served figures, empty answers and loops; Basalt and Aether are supported engines",
+      "body_lines": [
+        "- A performance result may carry cached_prompt_tokens when the engine answered a cold request from its prompt cache.",
+        "- A quality task may carry empty_answer (no answer text) and loop (the reply ended repeating itself). Neither changes the score.",
+        "- Basalt and Aether have engine catalogues. Both are attach only: myaibench measures a server you started yourself.",
+        "- The suite is unchanged (1.3.0)."
+      ]
+    },
     {
       "sha": "7a16d53a8e465432a5dfabea66afb8cf3db8bcee",
       "date": "2026-12-24",
