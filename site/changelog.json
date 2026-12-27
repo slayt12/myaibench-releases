@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-27T03:54:48.425Z",
-  "entries_sha256": "cb273c35a4922fcca759c35f960b13b83909b202d0acd3883665d2cd8863d988",
+  "generated_at": "2026-12-27T04:20:46.694Z",
+  "entries_sha256": "a9fcac77b1a49b700d1874333517d6d82135ad191ed2623510dcc4fb7d948d46",
   "entries": [
+    {
+      "sha": "f41abf7d217fee7745a9946590929101cdf32126",
+      "date": "2026-12-26",
+      "areas": [
+        "web"
+      ],
+      "subject": "Models are listed by their original publisher, with quants and fine-tunes on their own pages",
+      "body_lines": [
+        "- The Models page is a table of main models: name and creator, parameters, downloads, runs and last run. Click a heading to sort; filter by parameter size.",
+        "- A model's page shows its best configurations, its five latest runs and all runs, with tabs for Quants and Fine-tunes.",
+        "- Quants are grouped by size (Full, Q8 … Q1) at /models/<model>/quants; each quant keeps its own page.",
+        "- Fine-tunes of a model and their quants are at /models/<model>/quants/finetunes.",
+        "- Where a model card gives another name it is used (Mistral 5 Nano).",
+        "- Old model addresses still work or redirect to the new page.",
+        "- Models with no known publisher repo are not listed; their runs and pages stay reachable."
+      ]
+    },
     {
       "sha": "d0c7c06be257bff59f74cc2d49b174fe19758c9d",
       "date": "2026-12-26",
