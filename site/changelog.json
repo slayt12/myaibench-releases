@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T16:03:02.845Z",
-  "entries_sha256": "91262af26ccdd15409840c463a4df340ea0eda6e3216027ec60af2144cc1439f",
+  "generated_at": "2026-12-27T03:54:48.425Z",
+  "entries_sha256": "cb273c35a4922fcca759c35f960b13b83909b202d0acd3883665d2cd8863d988",
   "entries": [
+    {
+      "sha": "d0c7c06be257bff59f74cc2d49b174fe19758c9d",
+      "date": "2026-12-26",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.6.1: set an engine's path inside the TUI; yas 0.3.7 runs Strata packs",
+      "body_lines": [
+        "- Engine screen: press p (or click the hint) to give the path of an engine's executable (Project Maya: its folder). It is checked, saved and used from then on; an empty path goes back to PATH.",
+        "- yas 0.3.7: Mistral 5 Nano Compact and Ultra packs (.strata) can be benchmarked on yas. The drafter pack beside the model is used automatically and shown in the launch command.",
+        "- yas: the context limit can be set (max_context), and the thinking default of yas 0.3.4 and later is recorded correctly.",
+        "- A pack's runs on yas and on Strata are listed under the same model."
+      ]
+    },
+    {
+      "sha": "ac072e34e9689b056cbaa0ef13034bfbff9be317",
+      "date": "2026-12-26",
+      "areas": [
+        "spec"
+      ],
+      "subject": "The yas catalogue follows yas 0.3.7",
+      "body_lines": [
+        "- New settings: the context limit (max_context), f16_products and rounded_connections.",
+        "- The default host is 127.0.0.1."
+      ]
+    },
     {
       "sha": "d3aae2e7a61f9ca7b2192e0e91716c46d04b0336",
       "date": "2026-12-26",
