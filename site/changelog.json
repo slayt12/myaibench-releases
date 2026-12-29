@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-29T19:33:46.948Z",
-  "entries_sha256": "ce15f9eafbc998f663d6debba80d2297c5f64de85ad742c81350ddd6db3b5116",
+  "generated_at": "2026-12-29T19:37:49.838Z",
+  "entries_sha256": "8177db79653300b5992453a9be03a3eb36c5c64c28d6f9177bcce8dde6a91bd1",
   "entries": [
+    {
+      "sha": "8a44e2c4588ca97d88f3e46ff938201c5cbeb59e",
+      "date": "2026-12-29",
+      "areas": [
+        "tui"
+      ],
+      "subject": "macOS: a card is recognised from its name when the vendor line is missing",
+      "body_lines": [
+        "- system_profiler sometimes omits the vendor. Radeon, Arc, GeForce and Quadro names are still labelled."
+      ]
+    },
     {
       "sha": "9f5b5137d0822c4f10bad164867056dd9379ab1d",
       "date": "2026-12-29",
@@ -13,7 +24,8 @@
         "- A run now includes the generation of a released Intel, NVIDIA or AMD card, such as Ada Lovelace, Blackwell or RDNA 3.",
         "- A card the list does not know is left blank.",
         "- Windows and macOS names still match when they include (R), (TM) or a renderer tail such as /PCIe/SSE2."
-      ]
+      ],
+      "tui_release": "0.6.2"
     },
     {
       "sha": "d6994f4ce459f978183452cf87251f758233e14c",
