@@ -1,18 +1,16 @@
 {
-  "generated_at": "2026-12-29T20:19:43.023Z",
-  "entries_sha256": "78c0b04224d071fd455934120e53393eb58e0cb682386a04e9a87249b3d49402",
+  "generated_at": "2026-12-29T20:22:20.990Z",
+  "entries_sha256": "bbcca6c73ff1653f86a3099e224a746501a55095d2c381840ca315f0b89c3931",
   "entries": [
     {
-      "sha": "65a291ff22a5fd84e65241b9160ef50798f1cbf6",
+      "sha": "1cb905c9a77ead8fdce4aabb42267765b7689dd1",
       "date": "2026-12-29",
       "areas": [
         "web"
       ],
       "subject": "Sign in with an emailed link",
       "body_lines": [
-        "- The sign-in page can email a one-time link through the site's mail server.",
-        "- The form appears only when EMAIL_SERVER is set. Google and GitHub are unchanged.",
-        "- An emailed sign-in still does not grant admin rights."
+        "- The sign-in page can email a one-time link through the site's mail server."
       ]
     },
     {
