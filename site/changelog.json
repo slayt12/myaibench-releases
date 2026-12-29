@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-27T04:20:46.694Z",
-  "entries_sha256": "a9fcac77b1a49b700d1874333517d6d82135ad191ed2623510dcc4fb7d948d46",
+  "generated_at": "2026-12-29T19:33:46.948Z",
+  "entries_sha256": "ce15f9eafbc998f663d6debba80d2297c5f64de85ad742c81350ddd6db3b5116",
   "entries": [
+    {
+      "sha": "9f5b5137d0822c4f10bad164867056dd9379ab1d",
+      "date": "2026-12-29",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.6.2: a known graphics card is labelled with its generation",
+      "body_lines": [
+        "- A run now includes the generation of a released Intel, NVIDIA or AMD card, such as Ada Lovelace, Blackwell or RDNA 3.",
+        "- A card the list does not know is left blank.",
+        "- Windows and macOS names still match when they include (R), (TM) or a renderer tail such as /PCIe/SSE2."
+      ]
+    },
+    {
+      "sha": "d6994f4ce459f978183452cf87251f758233e14c",
+      "date": "2026-12-29",
+      "areas": [
+        "spec"
+      ],
+      "subject": "A run can name the graphics card's generation",
+      "body_lines": [
+        "- The submission may include the generation, such as Ampere or RDNA 2. It is left out when unknown, so older runs and older servers are unchanged."
+      ]
+    },
     {
       "sha": "f41abf7d217fee7745a9946590929101cdf32126",
       "date": "2026-12-26",
