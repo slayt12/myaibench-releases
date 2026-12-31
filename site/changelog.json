@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-29T20:27:08.737Z",
-  "entries_sha256": "6c6dbd9fc39e1ccd7a1756c07b78eff808e1d312f00f65064ab58171b107d4ce",
+  "generated_at": "2026-12-31T15:26:55.656Z",
+  "entries_sha256": "06a20b1e4c5e63a3743f445bf179a6d69e27f8528d4f6c27519dc8359f049ff8",
   "entries": [
+    {
+      "sha": "2b0d190ce0a1985ceb72def9c785b95850f8dc2f",
+      "date": "2026-12-31",
+      "areas": [
+        "web",
+        "spec"
+      ],
+      "subject": "Fairer rankings and memory filters, and clearer docs",
+      "body_lines": [
+        "- A configuration that scored 0 on quality now ranks with an overall score of 0 instead of being treated as if quality was never measured.",
+        "- The VRAM class and GPU generation filters use each run's own graphics card, so runs from one machine with different cards no longer mix, and CPU-only runs never get a VRAM class.",
+        "- Typing a marketed memory size such as 24 GB as a minimum or maximum also matches cards that report slightly less or more.",
+        "- Empty answers and loops are described as what they are, without guessing why.",
+        "- Docs: how rankings and filters work, which suite version each page shows, engine paths in the TUI, and yas context read-back."
+      ]
+    },
+    {
+      "sha": "d1b90889cef30caa8bec6ae9b15bf196b03aebbf",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Sign-in links by email work with more mail servers",
+      "body_lines": [
+        "- Emailed sign-in links can be sent through mail servers that use an encrypted connection from the start, as well as those that upgrade it.",
+        "- Mail account passwords with special characters no longer need hand-encoding."
+      ]
+    },
     {
       "sha": "1cb905c9a77ead8fdce4aabb42267765b7689dd1",
       "date": "2026-12-29",
