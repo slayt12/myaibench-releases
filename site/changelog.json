@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-31T22:27:41.667Z",
-  "entries_sha256": "5ab48f84ee2d9bf8299040d69f9ce1f4d2f49526faa73660fd38b439826f488c",
+  "generated_at": "2026-12-31T22:32:24.404Z",
+  "entries_sha256": "5e19ce9cc1c0815a95c4a1ee38e7dc9fc933bad49050822f30590e92ccf021fd",
   "entries": [
+    {
+      "sha": "f5c1b0040f50d3e9709cbf44c7651e2d379cbba4",
+      "date": "2026-12-31",
+      "areas": [
+        "tui"
+      ],
+      "subject": "Tests pass on macOS",
+      "body_lines": [
+        "- Two unit tests assumed a Linux temp dir and a supported OS; they now accept the macOS platform note and a symlinked temp dir."
+      ],
+      "tui_release": "0.7.0"
+    },
     {
       "sha": "cf6983d232e59deaa0f7577a148c90a96882ce0a",
       "date": "2026-12-31",
