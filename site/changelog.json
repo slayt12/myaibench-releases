@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-31T22:38:37.460Z",
-  "entries_sha256": "103afe2cbb1dd1af4be199deb154d2f855fc31ab4972887a403a71f1d7fbe269",
+  "generated_at": "2026-12-31T22:50:27.144Z",
+  "entries_sha256": "25e70417a2769bd8ee8dfa05153bb3e9a4eca0e6c9fa00fbc421396aff50b527",
   "entries": [
+    {
+      "sha": "2e744acf1b9a09390462764c2fb542791f76217f",
+      "date": "2026-12-31",
+      "areas": [
+        "tui"
+      ],
+      "subject": "Tests pass on Windows",
+      "body_lines": [
+        "- Two unit tests assumed /usr/bin/true and forward-slash paths; they now use the test binary itself and compare path components."
+      ]
+    },
     {
       "sha": "695824cfc5b889763bf28d0f147c4f61025ae523",
       "date": "2026-12-31",
