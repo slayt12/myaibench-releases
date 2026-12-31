@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-31T22:50:27.144Z",
-  "entries_sha256": "25e70417a2769bd8ee8dfa05153bb3e9a4eca0e6c9fa00fbc421396aff50b527",
+  "generated_at": "2026-12-31T22:52:28.938Z",
+  "entries_sha256": "d0655aa1142e2f86b07dae25c7d8822b5779f34756cf5d76ba88e87267b693e3",
   "entries": [
+    {
+      "sha": "e526d16c454bacad39c423cc299d28c5417bfd78",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Run pages show where a run sits among the other runs on the same GPU",
+      "body_lines": [
+        "- A new chart under the headline figures compares generation, prompt processing, concurrent speed, average power and peak VRAM with every visible run of the same suite version on the same GPU set: a band from the lowest to the highest, a tick at the median, a marker for this run.",
+        "- Peak VRAM is drawn against the GPU memory of the machine, so the fill reads as a share of the card.",
+        "- Every number is also in a table under the chart; runs on the CPU get no chart."
+      ]
+    },
     {
       "sha": "2e744acf1b9a09390462764c2fb542791f76217f",
       "date": "2026-12-31",
