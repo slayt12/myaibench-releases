@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-31T22:32:24.404Z",
-  "entries_sha256": "5e19ce9cc1c0815a95c4a1ee38e7dc9fc933bad49050822f30590e92ccf021fd",
+  "generated_at": "2026-12-31T22:38:37.460Z",
+  "entries_sha256": "103afe2cbb1dd1af4be199deb154d2f855fc31ab4972887a403a71f1d7fbe269",
   "entries": [
+    {
+      "sha": "695824cfc5b889763bf28d0f147c4f61025ae523",
+      "date": "2026-12-31",
+      "areas": [
+        "tui"
+      ],
+      "subject": "Windows build check passes",
+      "body_lines": [
+        "- A needless return in the Windows memory reader failed clippy there; no behaviour change."
+      ]
+    },
     {
       "sha": "f5c1b0040f50d3e9709cbf44c7651e2d379cbba4",
       "date": "2026-12-31",
