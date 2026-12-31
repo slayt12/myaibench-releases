@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-31T16:16:21.573Z",
-  "entries_sha256": "f907b42bc8fea95afc2f851bb50725d286193e2f04ad51732209c12f3b282edf",
+  "generated_at": "2026-12-31T22:23:09.594Z",
+  "entries_sha256": "5ab48f84ee2d9bf8299040d69f9ce1f4d2f49526faa73660fd38b439826f488c",
   "entries": [
+    {
+      "sha": "cf6983d232e59deaa0f7577a148c90a96882ce0a",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Memory type, speed and channels on hardware and run pages; docs for myaibench 0.7.0",
+      "body_lines": [
+        "- Hardware and run pages show the memory type, speed in MT/s and channel count when a run reports them. A hardware entry keeps one submission's reading (the newest run that has any), never a blend of several machines.",
+        "- Readings outside 100-20000 MT/s are dropped at ingest.",
+        "- Docs cover `engines --update`, shell completions, the engine path on the Engine screen, managed Basalt and Aether, and the current engine versions in the screen captures; the privacy page lists the new hardware fields.",
+        "- Run pages read speculative and GPU-split details from the updated catalogues."
+      ]
+    },
+    {
+      "sha": "291091d37133909e46438b7da1fb5207717de6e0",
+      "date": "2026-12-31",
+      "areas": [
+        "tui"
+      ],
+      "subject": "myaibench 0.7.0: engine updates, managed Basalt and Aether, memory details, completions",
+      "body_lines": [
+        "- `myaibench engines --update all|<engine>` runs each installed engine's own updater (Strata, Unsloth Studio, vLLM, MLX, yas release archives with checksum) and names the engines that must be updated by hand. Nothing running is restarted.",
+        "- Basalt and Aether can be started by myaibench when their binary is found; `p` on the Engine screen records where an engine lives. Aether runs `.basalt` packs too, and yas opens Aether containers.",
+        "- Hardware reports the memory type, speed and channel count where the system exposes them (native SMBIOS, macOS system_profiler, Windows CIM, or systemd-udev's record on Linux for ordinary users).",
+        "- `myaibench completions <shell>` generates bash, zsh, fish, PowerShell and elvish completions.",
+        "- Engine key files are written to a private temp file for the launch and removed after.",
+        "- `--set` keeps `auto` as a value where the setting lists it as a choice (Strata mtp).",
+        "- vLLM's version is read from its package metadata, so it no longer shows as unknown.",
+        "- Strata's mtp reader treats only an explicit off as no drafting."
+      ]
+    },
+    {
+      "sha": "82761b17a1076cfd488a7ae54f6636ad7ae203f1",
+      "date": "2026-12-31",
+      "areas": [
+        "spec"
+      ],
+      "subject": "Engine catalogues follow the latest releases, and memory details join the contract",
+      "body_lines": [
+        "- Catalogues re-read from each engine's own help: llama.cpp build 13865 (activation type, MoE host cache, KV offload directory, prompt hints), vLLM 0.36.0 choices, Strata 0.2.48 (mtp on|off|auto, dfly drafting, fp8/k8v8 KV, kv-grow, draft tokens), yas 0.3.9 (mmproj, fp8 products, Ada/Blackwell switches; own-drafts gone), Maya 1.2.48 wording, Unsloth Studio 2026.12.19.",
+        "- Basalt and Aether can now be launched by the client (catalogue version 3) with their launch settings; without a binary they stay attached or remote.",
+        "- Secrets that an engine only takes as a file flag use the new `cli_flag_file` apply kind, so a key never appears on the command line or in an upload.",
+        "- Enum choices may be numbers (effort levels given as a number).",
+        "- A submission may carry memory type, speed (MT/s) and channel count; all optional, never guessed."
+      ]
+    },
     {
       "sha": "341f5040f348861a3e418ed42ec04a4bd79871f1",
       "date": "2026-12-31",
