@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-31T15:26:55.656Z",
-  "entries_sha256": "06a20b1e4c5e63a3743f445bf179a6d69e27f8528d4f6c27519dc8359f049ff8",
+  "generated_at": "2026-12-31T15:47:44.378Z",
+  "entries_sha256": "b25148424df54dfe99e35363e13c11370c7c16d4ee2fb1a799a0caa7e6e76b02",
   "entries": [
+    {
+      "sha": "f8646d9f77c08cba8633df744913974e669730dc",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Improve email sign-in feedback and account onboarding",
+      "body_lines": [
+        "- Add a 30-second cooldown and confirmation to the email sign-in form.\\n- Default new email accounts to the email local part as their username.\\n- Send branded magic-link emails with the site logo."
+      ]
+    },
     {
       "sha": "2b0d190ce0a1985ceb72def9c785b95850f8dc2f",
       "date": "2026-12-31",
