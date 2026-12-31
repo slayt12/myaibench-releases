@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-31T15:47:44.378Z",
-  "entries_sha256": "b25148424df54dfe99e35363e13c11370c7c16d4ee2fb1a799a0caa7e6e76b02",
+  "generated_at": "2026-12-31T16:16:21.573Z",
+  "entries_sha256": "f907b42bc8fea95afc2f851bb50725d286193e2f04ad51732209c12f3b282edf",
   "entries": [
+    {
+      "sha": "341f5040f348861a3e418ed42ec04a4bd79871f1",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Prevent email scanners from consuming magic links",
+      "body_lines": [
+        "- Require a confirmation step before magic links are consumed.\\n- Prevent email scanners from creating sessions or consuming tokens prematurely."
+      ]
+    },
     {
       "sha": "f8646d9f77c08cba8633df744913974e669730dc",
       "date": "2026-12-31",
