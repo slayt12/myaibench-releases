@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-31T22:52:28.938Z",
-  "entries_sha256": "d0655aa1142e2f86b07dae25c7d8822b5779f34756cf5d76ba88e87267b693e3",
+  "generated_at": "2027-01-01T00:34:47.081Z",
+  "entries_sha256": "789c340380636f71956bfea1904df892f6da535d6332f31c1935b839b1d5a7f2",
   "entries": [
+    {
+      "sha": "5f3c263acb0494a731620036b255eaa850fd2467",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Run pages open with the GPU comparison and link to other recent runs",
+      "body_lines": [
+        "- The comparison with other runs on the same GPU is now the first section, and the figures it shows are no longer repeated as tiles.",
+        "- Up to five of the latest other runs appear as grey dots: hover one to see which run it is, click to open it.",
+        "- The same cards in a different slot order count as the same machine type, and repeated cards read \"2 × NVIDIA A40\". A run with nothing to compare against keeps its tiles.",
+        "- Reports moved from a tile to a small warning triangle beside Headline figures; signed-in visitors can report a run with a reason there.",
+        "- Peak RAM shows used and installed memory, and the tiles fill the width of the screen."
+      ]
+    },
+    {
+      "sha": "e0c64840ea5553bb55953c7bf7af3499ea024a2c",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Development sample data covers memory type, speed and channels",
+      "body_lines": [
+        "- Sample machines carry the memory details that current clients report, and public runs can be copied into a local database for development. Nothing changes on the site."
+      ]
+    },
+    {
+      "sha": "2d8bc2439f131b6782abde0c66929d99ffbd21e4",
+      "date": "2026-12-31",
+      "areas": [
+        "web"
+      ],
+      "subject": "Visit statistics with Statcounter, described on the privacy page",
+      "body_lines": [
+        "- The public pages now also count visits with Statcounter.",
+        "- The privacy page lists what it records, the cookie it sets and where to refuse it."
+      ]
+    },
+    {
+      "sha": "3000d6cce2d28f1a50c214de4f4656261899213f",
+      "date": "2026-12-31",
+      "areas": [
+        "web",
+        "tui"
+      ],
+      "subject": "Attached runs no longer get a false \"GPU was busy\" note",
+      "body_lines": [
+        "- A server you attach to already holds its model in GPU memory, which used to count as another program using the card. Attached runs now look at GPU utilisation only.",
+        "- Runs that start the engine themselves still check both memory and utilisation.",
+        "- The Review screen shows the same warning the run will record. Takes effect with the next client release."
+      ]
+    },
     {
       "sha": "e526d16c454bacad39c423cc299d28c5417bfd78",
       "date": "2026-12-31",
@@ -24,7 +76,8 @@
       "subject": "Tests pass on Windows",
       "body_lines": [
         "- Two unit tests assumed /usr/bin/true and forward-slash paths; they now use the test binary itself and compare path components."
-      ]
+      ],
+      "tui_release": "0.7.0"
     },
     {
       "sha": "695824cfc5b889763bf28d0f147c4f61025ae523",
@@ -46,8 +99,7 @@
       "subject": "Tests pass on macOS",
       "body_lines": [
         "- Two unit tests assumed a Linux temp dir and a supported OS; they now accept the macOS platform note and a symlinked temp dir."
-      ],
-      "tui_release": "0.7.0"
+      ]
     },
     {
       "sha": "cf6983d232e59deaa0f7577a148c90a96882ce0a",
